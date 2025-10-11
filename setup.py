@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="t6rcon",
-    version="0.1.1",
+    version="0.1.2",
     author="budiworld",
     author_email="budi.world@yahoo.com",
     description="A RCON module for Plutonium T6",
