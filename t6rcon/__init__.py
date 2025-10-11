@@ -1,4 +1,4 @@
 from .rcon import PlutoRCON
-import exceptions
+from . import exceptions
 
 __all__ = ["PlutoRCON", "exceptions"]
